@@ -1,7 +1,7 @@
 # 백은지
 
-* 0
-* 1
+* 스물다섯 스물하나
+* M.C.U
 
 page_사대부고1 
 
@@ -10,7 +10,7 @@ page_사대부고1
 * [위키피디아 정보](https://ko.wikipedia.org/wiki/%EC%A0%95%EB%B3%B4)
 * [김태리](https://namu.wiki/w/%EA%B9%80%ED%83%9C%EB%A6%AC)
 * [남주혁](https://namu.wiki/w/%EB%82%A8%EC%A3%BC%ED%98%81)
-* [SW 교육 포탈 EBS 이솦](https://www.ebssw.kr/)
+* [톰 홀랜드](https://namu.wiki/w/%ED%86%B0%20%ED%99%80%EB%9E%9C%EB%93%9C)
 
 
 # 수업 자료들
